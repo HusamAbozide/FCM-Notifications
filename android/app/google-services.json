@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537278439769",
+    "project_id": "recepies-notification",
+    "storage_bucket": "recepies-notification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537278439769:android:35f95b353cb57abdf8ac48",
+        "android_client_info": {
+          "package_name": "com.example.recepies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcKYiWeHUbgFeXv5UuGgRTMyCyqylsjso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
